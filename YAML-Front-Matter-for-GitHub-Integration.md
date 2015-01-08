@@ -1,0 +1,46 @@
+### YAML Front Matter Explained (All Optional)
+
+```
+---
+slug: quick-example (default value is based on repo file path minus extension)
+title: A Quick Example KB Article (default value is pulled from article body)
+
+categories: cat-slug1, cat-slug2 (default is no categories)
+tags: tag-slug1, tag-slug2 (default is no tags)
+
+author: [username]|[ID] (defaults to a user configured in Dashboard for KB articles)
+status: draft|pending|future|publish (defaults to pending)
+pubdate: [strtotime compatible] (defaults to `now`)
+
+excerpt: [short description/summary] (defaults is empty)
+
+comment_status: open|closed (default based on blog config)
+ping_status: open|closed (default based on blog config)
+---
+```
+
+When WP KB Articles pulls an article from your repo into WordPress for the first time, it will use the YAML Front Matter you provide at the top of the article, encapsulated by separators `---` `---` on their own line as seen above. Default values (as detailed above) will be used for any details that you do not define explicitly in the YAML Front Matter.
+
+Once the article is in WordPress, default values are no longer applied during any future updates. Any YAML Front Matter that _is_ in the file will always be mirrored back to WordPress, but any YAML Front Matter that is not yet defined will remain as-is on the WordPress side; i.e. fields that are not in the YAML Front Matter can be controlled exclusively through WordPress.
+
+This allows you to use as much or as little YAML Front Matter as you like. It comes down to a decision on your part as to whether you want to maintain metadata associated with an article from within WordPress (e.g. not including much, if any, YAML Front Matter); or you can choose to provide YAML Front Matter when you publish an article, or later during an update, and it will be mirrored to your WordPress installation.
+
+---
+
+## To Help Explain This Further
+
+**Q:** How can I update the title of an article?
+
+**A:** If you did not supply a `title:` in the YAML Front Matter, you can simply log into WordPress and change the title there. If you _did_ define a title in the YAML Front Matter, you should change the title in your YAML Front Matter and wait for an automatic update to occur periodically.
+
+---
+
+**Q:** I added YAML Front Matter, but now I've decided that I want control over the title from within WordPress instead. How can I accomplish this?
+
+**A:** Remove the `title:` from your YAML Front Matter and then log into WordPress and you'll have full control over a custom title from that point forward. Fields in your YAML are mirrored back to WordPress periodically (if they exist). Remove the field from your YAML and you gain control over it from within WordPress.
+
+---
+
+**Q:** If I change the categories/tags in the YAML Front Matter, does my new set of categories/tags replace the old set? Or do they get added and others are preserved?
+
+**A:** What you put into the YAML Front Matter is mirrored back to WordPress. If you change categories/tags in the YAML, any old categories/tags are removed automatically and your new configuration will be applied then.

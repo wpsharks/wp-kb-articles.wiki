@@ -44,3 +44,13 @@ This allows you to use as much or as little YAML Front Matter as you like. It co
 **Q:** If I change the categories/tags in the YAML Front Matter, does my new set of categories/tags replace the old set? Or do they get added and others are preserved?
 
 **A:** What you put into the YAML Front Matter is mirrored back to WordPress. If you change categories/tags in the YAML, any old categories/tags are removed automatically and your new configuration will be applied then.
+
+---
+
+**Q:** What about `pubdate:` in YAML Front Matter? If I set that to `now` and then it updates again later will that change the pubdate each time the article content changes?
+
+**A:** It's for this very reason that a relative `pubdate:` in your YAML will be used only during the initial insertion of the article when it goes into WordPress for the first time. Therefore, a relative `pubdate` is one exception to the rules above.
+
+For instance, if you set `pubdate: now` or `pubdate: +3 days`, those are relative times. They apply only during the initial insertion of the article. Relative dates are bypassed on all future article updates.
+
+However, you can still change the publish date via YAML Front Matter. You just need to use a non-relative pubdate; e.g. `pubdate: 2015-01-30`, `pubdate: Jan 30th, 2015`, etc. Anything compatible with PHP's `strtotime()` function.

@@ -49,7 +49,7 @@ This allows you to use as much or as little YAML Front Matter as you like. It co
 
 **Q:** If I assign an article to one or more categories/tags that do not yet exist, are those categories/tags created on-the-fly automatically?
 
-**A:** Yes. Any categories and/or tags that you define in slug format will be created automatically if they currently do not exist; i.e. this makes it very easy to use YAML Front Matter to tag your articles.
+**A:** Yes. Any categories and/or tags that you define in slug format will be created automatically if they currently do not exist. This makes it very easy to use YAML Front Matter to categorize and/or tag your articles in various ways.
 
 ---
 

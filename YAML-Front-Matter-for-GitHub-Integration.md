@@ -12,7 +12,7 @@ author: [username]|[ID] (defaults to a user configured in Dashboard for KB artic
 status: draft|pending|future|publish (defaults to pending)
 pubdate: [strtotime compatible] (defaults to `now`)
 
-excerpt: [short description/summary] (defaults is empty)
+excerpt: [short description/summary] (default is empty)
 
 comment_status: open|closed (default based on blog config)
 ping_status: open|closed (default based on blog config)
@@ -53,4 +53,4 @@ This allows you to use as much or as little YAML Front Matter as you like. It co
 
 For instance, if you set `pubdate: now` or `pubdate: +3 days`, those are relative times. They apply only during the initial insertion of the article. Relative dates are bypassed on all future article updates.
 
-However, you can still change the publish date via YAML Front Matter. You just need to use a non-relative pubdate; e.g. `pubdate: 2015-01-30`, `pubdate: Jan 30th, 2015`, etc. Anything compatible with PHP's `strtotime()` function.
+However, you can still change the publish date via YAML Front Matter. You just need to use a non-relative date; e.g. `pubdate: 2015-01-30`, `pubdate: Jan 30th, 2015`, etc. Anything compatible with PHP's `strtotime()` function.

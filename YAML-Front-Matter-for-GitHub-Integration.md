@@ -44,6 +44,11 @@ This allows you to use as much or as little YAML Front Matter as you like. It co
 **Q:** If I change the categories/tags in the YAML Front Matter, does my new set of categories/tags replace the old set? Or do they get added and others are preserved?
 
 **A:** What you put into the YAML Front Matter is mirrored back to WordPress. If you change categories/tags in the YAML, any old categories/tags are removed automatically and your new configuration will be applied then.
+---
+
+**Q:** If I assign an article to one or more categories/tags that do not yet exist, are those categories/tags created on-the-fly automatically?
+
+**A:** Yes. Any categories and/or tags that you define in slug format will be created automatically if they currently do not exist in one of these custom taxonomies for KB articles.
 
 ---
 

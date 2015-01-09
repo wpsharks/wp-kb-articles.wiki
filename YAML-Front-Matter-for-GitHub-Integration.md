@@ -5,8 +5,8 @@
 slug: quick-example (default value is based on repo file path minus extension)
 title: A Quick Example KB Article (default value is pulled from article body)
 
-categories: cat-slug1, cat-slug2 (default is no categories)
-tags: tag-slug1, tag-slug2 (default is no tags)
+categories: cat-slug1, cat-slug2, 3, 4 (slugs or IDs; default is no categories)
+tags: tag-slug1, tag-slug2, 3, 4 (slugs or IDs; default is no tags)
 
 author: [username]|[ID] (defaults to a user configured in Dashboard for KB articles)
 status: draft|pending|future|publish (defaults to pending)

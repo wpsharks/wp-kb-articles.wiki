@@ -60,3 +60,7 @@ This allows you to use as much or as little YAML Front Matter as you like. It co
 For instance, if you set `pubdate: now` or `pubdate: +3 days`, those are relative times. They apply only during the initial insertion of the article. Relative dates are bypassed on all future article updates.
 
 However, you can still change the publish date via YAML Front Matter. You just need to use a non-relative date; e.g. `pubdate: 2015-01-30`, `pubdate: Jan 30th, 2015`, etc. Anything compatible with PHP's `strtotime()` function.
+
+---
+
+Referencing: https://github.com/websharks/wp-kb-articles-kb/issues/1

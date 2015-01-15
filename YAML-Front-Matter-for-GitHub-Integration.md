@@ -14,8 +14,8 @@ pubdate: [strtotime compatible] (defaults to `now`)
 
 excerpt: [short description/summary] (default is empty)
 
-comment_status: open|closed (default based on blog config)
-ping_status: open|closed (default based on blog config)
+comment-status: open|closed (default based on blog config)
+ping-status: open|closed (default based on blog config)
 ---
 ```
 

@@ -18,6 +18,7 @@ comment-status: open|closed (default based on blog config)
 ping-status: open|closed (default based on blog config)
 
 github-issue: 1|owner/repo#1|[URL leading to an issue]
+    NOTE: this can be `github-issue: ` or just `issue:`.
 ---
 ```
 

@@ -17,7 +17,7 @@ excerpt: [short description/summary] (default is empty)
 comment-status: open|closed (default based on blog config)
 ping-status: open|closed (default based on blog config)
 
-github-issue: 1 or [owner/repo#1] or [URL leading to an issue]
+github-issue: 1|owner/repo#1|[URL leading to an issue]
 ---
 ```
 

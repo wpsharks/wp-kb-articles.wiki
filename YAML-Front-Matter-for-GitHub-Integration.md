@@ -19,6 +19,9 @@ ping-status: open|closed (default based on blog config)
 
 github-issue: 1|owner/repo#1|[URL leading to an issue]
     NOTE: this can be `github-issue: ` or just `issue:`.
+
+toc-enable: true|false (defaults to config. option in the Dashboard)
+    NOTE: this enables|disables an auto-generated Table of Contents.
 ---
 ```
 

@@ -9,7 +9,7 @@ categories: cat-slug1, cat-slug2, 3, 4 # (slugs or IDs; default is no categories
 tags: tag-slug1, tag-slug2, 3, 4 # (slugs or IDs; default is no tags)
 
 author: username|ID # (defaults to a user configured in Dashboard for KB articles)
-status: draft|pending|pending-via-github|future|publish # (defaults to pending)
+status: draft|pending|pending-via-github|future|publish # (defaults to pending-via-github)
 pubdate: strtotime compatible # (defaults to `now`)
 
 excerpt: short description/summary # (default is empty)
